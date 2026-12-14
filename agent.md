@@ -3,6 +3,7 @@ layout: default
 title: های حافظه در عامل‌های هوش مصنوعی (AI Agents)
 
 ---
+<div dir="rtl" markdown="1">
 ## داکیومنت آموزشی: معماری هماهنگ‌سازی و سیستم‌های حافظه در عامل‌های هوش مصنوعی (AI Agents)
 
 ### ۱. نمای کلی (Big Picture)
@@ -167,6 +168,9 @@ sequenceDiagram
 * ✅ **بدون `LTM`، عامل رشد نمی‌کند:** حافظه بلندمدت عامل را از یک سیستم واکنشی به یک دستیار شخصی‌سازی‌شده و یادگیرنده تبدیل می‌کند.
 
 
-* ✅ **حافظه فعال نیازمند چرخه است:** ترکیب `Embeddings` + `Vector Store` + `Memory Controller` + `RAG` + `Reflection` حافظه را زنده نگه می‌دارد.
+* ✅ **حافظه فعال نیازمند چرخه است:** ترکیب `Embeddings` + `Vector Store` + `Memory Controller` + `RAG` +
+* `Reflection` حافظه را زنده نگه می‌دارد.
 
+
+</div>
 
